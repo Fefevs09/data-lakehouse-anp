@@ -1,0 +1,4 @@
+# Dependências para rodar queries/analise_duckdb.py localmente (fora do container).
+# O container jupyter já traz pyspark, delta-spark, pandas e duckdb (ver Dockerfile).
+duckdb
+pandas
